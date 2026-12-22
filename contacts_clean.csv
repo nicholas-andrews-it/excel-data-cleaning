@@ -1,0 +1,11 @@
+First Name,Last Name,City,Phone,Email,Signup Date,Note
+John,Smith,Houston,(713) 555-0142,john.smith@example.com,2026-01-05,
+Maria,Lopez,Houston,(713) 555-0198,maria.lopez@example.com,2026-01-07,
+David,Chen,Dallas,(214) 555-0110,,2026-01-09,Email invalid (david.chen@example) - needs check
+Aisha,Brown,Austin,(512) 555-0177,aisha.brown@example.com,2026-01-12,
+Kevin,O'Neil,Austin,,kevin.oneil@example.com,2026-01-15,Phone missing
+Laura,Kim,San Antonio,(210) 555-0133,laura.kim@example.com,2026-01-16,
+Tom,Reyes,San Antonio,(210) 555-0164,tom.reyes@example.com,2026-01-18,
+Grace,Patel,Dallas,(214) 555-0120,grace.patel@example.com,2026-01-20,
+Ben,Walker,Fort Worth,(817) 555-0101,,2026-01-22,Email missing
+Nina,Torres,Fort Worth,(817) 555-0188,nina.torres@example.com,2026-01-25,
